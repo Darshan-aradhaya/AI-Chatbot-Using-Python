@@ -1,0 +1,128 @@
+[
+  {
+    "timestamp": "2025-08-26T13:35:48.950405",
+    "user_input": "Hi",
+    "bot_response": "Greetings! How may I assist you?",
+    "intent": "greeting",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-26T13:36:27.990122",
+    "user_input": "hello",
+    "bot_response": "Greetings! How may I assist you?",
+    "intent": "greeting",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-26T13:36:37.776162",
+    "user_input": "tell me a joke",
+    "bot_response": "Why do programmers prefer dark mode? Because light attracts bugs! 🐛",
+    "intent": "joke",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-26T13:36:47.370916",
+    "user_input": "what is AI?",
+    "bot_response": "I'm not sure how to respond to that. Type 'help' to see what I can do!",
+    "intent": "unknown",
+    "confidence": 0.0
+  },
+  {
+    "timestamp": "2025-08-26T13:36:53.716045",
+    "user_input": "help",
+    "bot_response": "I can help you with:\n• General conversation and greetings\n• Answer questions about AI\n• Tell jokes\n• Provide information on various topics\n• Type 'help' anytime for this menu",
+    "intent": "help",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-26T13:37:09.221820",
+    "user_input": "tell me what is NLP",
+    "bot_response": "I'm not sure how to respond to that. Type 'help' to see what I can do!",
+    "intent": "unknown",
+    "confidence": 0.0
+  },
+  {
+    "timestamp": "2025-08-26T13:37:13.850542",
+    "user_input": "help",
+    "bot_response": "I can help you with:\n• General conversation and greetings\n• Answer questions about AI\n• Tell jokes\n• Provide information on various topics\n• Type 'help' anytime for this menu",
+    "intent": "help",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-26T13:37:19.662384",
+    "user_input": "tell me a joke",
+    "bot_response": "Why don't scientists trust atoms? Because they make up everything! 😄",
+    "intent": "joke",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-26T13:37:32.126859",
+    "user_input": "tell me a joke",
+    "bot_response": "Why do programmers prefer dark mode? Because light attracts bugs! 🐛",
+    "intent": "joke",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-26T14:22:41.421352",
+    "user_input": "tell me a joke",
+    "bot_response": "I told my computer a joke about UDP... but it didn't get it. 😂",
+    "intent": "joke",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-26T14:22:43.847663",
+    "user_input": "help",
+    "bot_response": "I can help you with:\n• General conversation and greetings\n• Answer questions about AI\n• Tell jokes\n• Provide information on various topics\n• Type 'help' anytime for this menu",
+    "intent": "help",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-26T14:22:46.328481",
+    "user_input": "hello",
+    "bot_response": "Hey! I'm here to assist you.",
+    "intent": "greeting",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-08-26T14:24:33.496180",
+    "user_input": "tell me a joke",
+    "bot_response": "How many programmers does it take to change a light bulb? None, that's a hardware problem! 💡",
+    "intent": "joke",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-09-02T15:20:18.236381",
+    "user_input": "hello",
+    "bot_response": "Greetings! How may I assist you?",
+    "intent": "greeting",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-09-02T15:20:23.917381",
+    "user_input": "tell me a joke",
+    "bot_response": "How many programmers does it take to change a light bulb? None, that's a hardware problem! 💡",
+    "intent": "joke",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-09-02T15:20:38.557088",
+    "user_input": "what is AI?",
+    "bot_response": "I'm not sure how to respond to that. Type 'help' to see what I can do!",
+    "intent": "unknown",
+    "confidence": 0.0
+  },
+  {
+    "timestamp": "2025-09-02T15:20:48.728513",
+    "user_input": "help",
+    "bot_response": "I can help you with:\n• General conversation and greetings\n• Answer questions about AI\n• Tell jokes\n• Provide information on various topics\n• Type 'help' anytime for this menu",
+    "intent": "help",
+    "confidence": 1.0
+  },
+  {
+    "timestamp": "2025-09-02T15:49:36.514716",
+    "user_input": "Hi",
+    "bot_response": "Hello! How can I help you today?",
+    "intent": "greeting",
+    "confidence": 1.0
+  }
+]
